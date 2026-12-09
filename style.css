@@ -696,6 +696,7 @@ blockquote p + p{margin-top:6px !important;}
   letter-spacing:.08em;
   color:rgba(248,250,252,.5);
   margin-left:4px;
+  white-space:nowrap;
 }
 .card .btn{margin-top:auto;}
 
