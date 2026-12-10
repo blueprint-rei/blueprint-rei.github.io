@@ -2433,7 +2433,12 @@ blockquote p + p{margin-top:6px !important;}
   max-width:980px;
   margin-inline:auto;
 }
-.cl-index-list .cl-index-card{max-width:none;}
+.cl-index-list .cl-index-card{
+  max-width:none;
+  display:flex;
+  flex-direction:column;
+}
+.cl-index-list .cl-index-more{margin-top:auto;padding-top:20px;align-self:flex-start;}
 .cl-index-new{
   margin-left:auto;
   flex:none;
@@ -2972,3 +2977,450 @@ blockquote p + p{margin-top:6px !important;}
 
 /* 見出しが語の途中で折り返さないように（キロンコラム） */
 .ch-title{word-break:auto-phrase;line-break:strict;}
+
+/* =========================================================
+   COLUMN 03 — WIND ERA  (column-wind-era.html)
+   ========================================================= */
+
+/* ---------- hero: air glyph ---------- */
+
+.we-glyph{
+  stroke:var(--gold);
+  stroke-width:1.2;
+  stroke-linejoin:round;
+  opacity:.92;
+}
+
+/* ---------- figure caption (light / dark) ---------- */
+
+.we-caption{
+  max-width:780px;
+  margin:clamp(18px,3vw,24px) auto 0;
+  text-align:center;
+  font-size:11.5px;
+  line-height:2;
+  letter-spacing:.03em;
+  color:#7b8496;
+  word-break:auto-phrase;
+}
+.we-caption--dark{color:rgba(248,250,252,.52);}
+
+/* ---------- 4 elements (light) ---------- */
+
+.we-elements{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+  max-width:1010px;
+  margin:clamp(18px,3vw,26px) auto 0;
+}
+.we-el{
+  display:flex;
+  flex-direction:column;
+  padding:20px 18px 18px;
+  border:1px solid rgba(27,39,64,.12);
+  background:linear-gradient(160deg, rgba(255,255,255,.95) 0%, rgba(255,255,255,.55) 100%);
+  box-shadow:0 24px 48px -48px rgba(11,17,32,.6);
+}
+.we-el-en{
+  font-family:var(--sans);
+  font-size:9px;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:#8f6f1c;
+}
+.we-el h3{
+  margin-top:6px;
+  font-size:1.16rem;
+  font-weight:600;
+  letter-spacing:.16em;
+  line-height:1.5;
+  color:#0f1a2e;
+}
+.we-el-quad{
+  margin-top:2px;
+  font-family:var(--sans);
+  font-size:10.5px;
+  letter-spacing:.14em;
+  color:#a8822a;
+}
+.we-el p:not(.we-el-en):not(.we-el-quad):not(.we-el-signs){
+  margin-top:12px;
+  padding-top:11px;
+  border-top:1px solid rgba(27,39,64,.1);
+  font-size:11.8px;
+  line-height:1.95;
+  letter-spacing:.02em;
+  color:#4a5468;
+  word-break:auto-phrase;
+}
+.we-el-signs{
+  margin-top:auto;
+  padding-top:12px;
+  font-family:var(--sans);
+  font-size:10px;
+  letter-spacing:.08em;
+  color:#8b93a3;
+}
+.we-el.is-air{
+  border-color:rgba(212,175,55,.62);
+  border-top:2px solid rgba(212,175,55,.8);
+  background:linear-gradient(160deg, rgba(212,175,55,.16) 0%, rgba(255,255,255,.72) 100%);
+}
+.we-el.is-air h3{color:#8f6f1c;}
+
+/* ---------- triplicity cards (dark) ---------- */
+
+.we-tri{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  max-width:1000px;
+  margin:clamp(18px,3vw,26px) auto 0;
+}
+.we-tri-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  padding:clamp(22px,3vw,28px) clamp(20px,2.6vw,24px) 22px;
+  border:1px solid rgba(212,175,55,.22);
+  background:linear-gradient(165deg, rgba(255,255,255,.055) 0%, rgba(212,175,55,.03) 100%);
+  background-color:rgba(11,17,32,.62);
+}
+.we-tri-card::before{
+  content:"";
+  position:absolute;
+  inset:6px;
+  border:1px solid rgba(212,175,55,.08);
+  pointer-events:none;
+}
+.we-tri-role{
+  font-family:var(--sans);
+  font-size:9px;
+  letter-spacing:.24em;
+  text-transform:uppercase;
+  color:rgba(243,229,171,.52);
+}
+.we-tri-planet{
+  display:flex;
+  align-items:baseline;
+  gap:10px;
+  margin-top:10px;
+}
+.we-tri-planet b{
+  font-size:clamp(1.1rem,4vw,1.34rem);
+  font-weight:600;
+  letter-spacing:.14em;
+  color:var(--gold-l);
+}
+.we-tri-planet span{
+  font-family:var(--sans);
+  font-size:9.5px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:rgba(248,250,252,.42);
+}
+.we-tri-fn{
+  margin-top:10px;
+  font-size:11.5px;
+  line-height:1.9;
+  letter-spacing:.04em;
+  color:rgba(243,229,171,.8);
+  word-break:auto-phrase;
+}
+.we-tri-body{
+  margin-top:14px;
+  padding-top:12px;
+  border-top:1px solid rgba(212,175,55,.16);
+  font-size:12.2px;
+  line-height:2.05;
+  letter-spacing:.02em;
+  color:rgba(248,250,252,.68);
+  word-break:auto-phrase;
+}
+
+.cl-intro .cl-pull{margin-top:clamp(30px,4.6vw,44px);}
+
+/* ---------- design questions (light) ---------- */
+
+.we-questions{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+  max-width:920px;
+  margin:clamp(18px,3vw,26px) auto 0;
+}
+.we-question{
+  display:flex;
+  flex-direction:column;
+  gap:9px;
+  padding:22px 20px;
+  border:1px solid rgba(27,39,64,.12);
+  border-top:2px solid rgba(212,175,55,.55);
+  background:linear-gradient(160deg, rgba(255,255,255,.95) 0%, rgba(255,255,255,.6) 100%);
+}
+.we-question span{
+  font-family:var(--sans);
+  font-size:9px;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:#a8822a;
+}
+.we-question p{
+  font-size:clamp(.92rem,3.6vw,1.02rem);
+  line-height:1.85;
+  letter-spacing:.04em;
+  color:#16233b;
+  word-break:auto-phrase;
+}
+.we-define{
+  max-width:840px;
+  margin:16px auto 0;
+  padding:22px 26px;
+  border:1px solid rgba(212,175,55,.4);
+  background:linear-gradient(100deg, rgba(212,175,55,.14) 0%, rgba(212,175,55,.02) 85%);
+  text-align:center;
+}
+.we-define p{
+  font-size:clamp(.95rem,3.8vw,1.12rem);
+  line-height:2;
+  letter-spacing:.05em;
+  color:#16233b;
+  word-break:auto-phrase;
+}
+.we-define em{color:#8f6f1c;}
+
+/* ---------- blame vs structure (light) ---------- */
+
+.we-compare{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr);
+  align-items:stretch;
+  max-width:920px;
+  margin:clamp(18px,3vw,26px) auto 0;
+}
+.we-side{
+  display:flex;
+  flex-direction:column;
+  padding:clamp(22px,3.4vw,28px) clamp(20px,3vw,26px);
+  border:1px solid rgba(27,39,64,.12);
+  background:linear-gradient(160deg, rgba(255,255,255,.95) 0%, rgba(255,255,255,.6) 100%);
+}
+.we-side--new{
+  border-color:rgba(212,175,55,.55);
+  border-left:2px solid rgba(212,175,55,.7);
+  background:linear-gradient(160deg, rgba(212,175,55,.14) 0%, rgba(255,255,255,.66) 100%);
+}
+.we-side-en{
+  font-family:var(--sans);
+  font-size:9px;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:#8f6f1c;
+}
+.we-side h3{
+  margin-top:8px;
+  font-size:clamp(1rem,3.7vw,1.14rem);
+  font-weight:600;
+  line-height:1.7;
+  letter-spacing:.06em;
+  color:#0f1a2e;
+  word-break:auto-phrase;
+}
+.we-side--new h3{color:#8f6f1c;}
+.we-side-tag{
+  margin-top:8px;
+  font-size:12px;
+  line-height:1.9;
+  letter-spacing:.02em;
+  color:#5c6577;
+  word-break:auto-phrase;
+}
+.we-side ul{
+  margin-top:14px;
+  padding-top:12px;
+  border-top:1px solid rgba(27,39,64,.1);
+}
+.we-side li{
+  position:relative;
+  padding-left:14px;
+  font-size:12.2px;
+  line-height:1.95;
+  letter-spacing:.02em;
+  color:#4a5468;
+  word-break:auto-phrase;
+}
+.we-side li + li{margin-top:7px;}
+.we-side li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.85em;
+  width:5px;height:5px;
+  border:1px solid rgba(168,130,42,.7);
+  transform:rotate(45deg);
+}
+.we-mid{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:15px;
+  color:rgba(168,130,42,.8);
+}
+
+/* ---------- 6 steps (light) ---------- */
+
+.we-steps{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+  max-width:980px;
+  margin:clamp(18px,3vw,26px) auto 0;
+}
+.we-step{
+  position:relative;
+  padding:20px 20px 18px;
+  border:1px solid rgba(27,39,64,.12);
+  background:linear-gradient(160deg, rgba(255,255,255,.95) 0%, rgba(255,255,255,.6) 100%);
+}
+.we-step-num{
+  font-family:var(--sans);
+  font-size:9px;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:#a8822a;
+}
+.we-step h3{
+  margin-top:7px;
+  font-size:clamp(.95rem,3.6vw,1rem);
+  font-weight:600;
+  line-height:1.7;
+  letter-spacing:.05em;
+  color:#0f1a2e;
+  word-break:auto-phrase;
+}
+.we-step p{
+  margin-top:7px;
+  font-size:12px;
+  line-height:1.95;
+  letter-spacing:.02em;
+  color:#4a5468;
+  word-break:auto-phrase;
+}
+
+/* ---------- three limits (dark) ---------- */
+
+.we-three{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  max-width:960px;
+  margin:clamp(18px,3vw,26px) auto 0;
+}
+.we-three-card{
+  padding:24px 22px 22px;
+  border:1px solid rgba(212,175,55,.22);
+  background:rgba(11,17,32,.55);
+}
+.we-three-card.is-key{
+  border-color:rgba(212,175,55,.55);
+  background:linear-gradient(160deg, rgba(212,175,55,.15) 0%, rgba(212,175,55,.02) 100%);
+}
+.we-three-label{
+  font-family:var(--sans);
+  font-size:9px;
+  letter-spacing:.24em;
+  text-transform:uppercase;
+  color:rgba(243,229,171,.52);
+}
+.we-three-card h3{
+  margin-top:10px;
+  font-size:clamp(1rem,3.7vw,1.1rem);
+  font-weight:600;
+  line-height:1.7;
+  letter-spacing:.07em;
+  color:#fbfcfe;
+  word-break:auto-phrase;
+}
+.we-three-card.is-key h3{color:var(--gold-l);}
+.we-three-card p{
+  margin-top:10px;
+  font-size:12.2px;
+  line-height:2.05;
+  letter-spacing:.02em;
+  color:rgba(248,250,252,.7);
+  word-break:auto-phrase;
+}
+
+/* ---------- closing pull (dark) ---------- */
+
+.we-pull{
+  max-width:880px;
+  margin:clamp(38px,5.4vw,56px) auto 0;
+  padding-top:clamp(28px,4vw,36px);
+  border-top:1px solid rgba(212,175,55,.26);
+  text-align:center;
+  font-size:clamp(1.04rem,4.4vw,1.4rem);
+  font-weight:600;
+  line-height:2.05;
+  letter-spacing:.06em;
+  color:#fbfcfe;
+  word-break:auto-phrase;
+}
+
+/* ---------- wind era: responsive ---------- */
+
+@media (max-width:900px){
+  .we-elements{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .we-tri{grid-template-columns:minmax(0,1fr);max-width:560px;}
+  .we-steps{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .we-three{grid-template-columns:minmax(0,1fr);max-width:560px;}
+}
+
+@media (max-width:760px){
+  .we-questions{grid-template-columns:minmax(0,1fr);gap:10px;}
+  .we-compare{grid-template-columns:minmax(0,1fr);}
+  .we-mid{padding:8px 0;}
+  .we-mid span{display:inline-block;transform:rotate(90deg);}
+}
+
+@media (max-width:720px){
+  .we-el{padding:16px 14px 15px;}
+  .we-el h3{font-size:1.04rem;}
+  .we-el p:not(.we-el-en):not(.we-el-quad):not(.we-el-signs){font-size:11.2px;line-height:1.9;}
+  .we-el-signs{font-size:9.5px;}
+  .we-caption{font-size:11px;text-align:left;}
+  .we-tri-card{padding:22px 18px 20px;}
+  .we-tri-body{font-size:11.8px;line-height:2;}
+  .we-question{padding:18px 18px;}
+  .we-define{padding:18px 20px;}
+  .we-define p{font-size:.94rem;line-height:1.95;}
+  .we-step{padding:18px 16px 16px;}
+  .we-step p{font-size:11.5px;}
+  .we-three-card{padding:20px 18px;}
+  .we-three-card p{font-size:11.8px;}
+  .we-pull{font-size:1rem;line-height:2.05;}
+}
+
+@media (max-width:360px){
+  .we-elements{grid-template-columns:minmax(0,1fr);}
+  .we-steps{grid-template-columns:minmax(0,1fr);}
+}
+
+/* ---------- top page: three column cards ---------- */
+
+.cl-index-list--3{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  max-width:1120px;
+}
+.cl-index-list--3 .cl-index-card{padding:clamp(24px,2.4vw,32px) clamp(20px,2.2vw,28px);}
+.cl-index-list--3 .cl-index-card h3{font-size:clamp(1rem,1.55vw,1.1rem);line-height:1.8;}
+.cl-index-list--3 .cl-index-text{font-size:.84rem;line-height:2;}
+.cl-index-list--3 .cl-index-more{margin-top:auto;}
+
+@media (max-width:1000px){
+  .cl-index-list--3{grid-template-columns:minmax(0,1fr);max-width:880px;}
+  .cl-index-list--3 .cl-index-card h3{font-size:clamp(1.06rem,3.8vw,1.32rem);}
+  .cl-index-list--3 .cl-index-text{font-size:clamp(.84rem,3.4vw,.94rem);}
+}
