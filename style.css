@@ -4006,3 +4006,192 @@ blockquote p + p{margin-top:6px !important;}
 @media (min-width:721px){
   .footer-link a{white-space:nowrap;}
 }
+
+/* =========================================================
+   COLUMN 05 — CURRY  (column-curry.html)
+   ========================================================= */
+
+/* ---------- hero: curry bowl glyph ---------- */
+
+.cu-glyph{
+  stroke:var(--gold);
+  stroke-width:1.2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  opacity:.92;
+}
+
+/* ---------- five material cards (dark) ---------- */
+
+.cu-mats{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:10px;
+  max-width:1010px;
+  margin:clamp(18px,3vw,26px) auto 0;
+}
+.cu-mat{
+  position:relative;
+  padding:20px 12px 18px;
+  border:1px solid rgba(212,175,55,.24);
+  background:linear-gradient(165deg, rgba(255,255,255,.055) 0%, rgba(212,175,55,.03) 100%);
+  background-color:rgba(11,17,32,.62);
+  text-align:center;
+}
+.cu-mat-num{
+  font-family:var(--sans);
+  font-size:9px;
+  letter-spacing:.24em;
+  color:rgba(243,229,171,.5);
+}
+.cu-mat-name{
+  margin-top:9px;
+  font-size:clamp(.94rem,3.6vw,1.06rem);
+  font-weight:600;
+  line-height:1.6;
+  letter-spacing:.1em;
+  color:var(--gold-l);
+  word-break:auto-phrase;
+}
+.cu-mat-en{
+  margin-top:6px;
+  font-family:var(--sans);
+  font-size:9px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:rgba(248,250,252,.4);
+}
+
+/* ---------- one-line invitation (dark) ---------- */
+
+.cu-line{
+  max-width:800px;
+  margin:clamp(26px,4vw,38px) auto 0;
+  text-align:center;
+  font-size:clamp(1rem,3.9vw,1.16rem);
+  font-weight:600;
+  line-height:2.05;
+  letter-spacing:.07em;
+  color:var(--gold-l);
+  word-break:auto-phrase;
+}
+
+/* ---------- four element curries (dark cards) ---------- */
+
+.cu-tris{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;
+  max-width:1000px;
+  margin:clamp(18px,3vw,26px) auto 0;
+}
+.cu-tri{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  padding:clamp(22px,3vw,30px) clamp(20px,2.8vw,28px) clamp(22px,3vw,28px);
+  border:1px solid rgba(212,175,55,.22);
+  background:linear-gradient(165deg, rgba(255,255,255,.055) 0%, rgba(212,175,55,.03) 100%);
+  background-color:rgba(11,17,32,.62);
+}
+.cu-tri::before{
+  content:"";
+  position:absolute;
+  inset:6px;
+  border:1px solid rgba(212,175,55,.08);
+  pointer-events:none;
+}
+.cu-tri-en{
+  font-family:var(--sans);
+  font-size:9px;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:rgba(243,229,171,.52);
+}
+.cu-tri h3{
+  margin-top:8px;
+  font-size:clamp(1rem,3.6vw,1.2rem);
+  font-weight:600;
+  line-height:1.8;
+  letter-spacing:.06em;
+  color:var(--gold-l);
+  word-break:auto-phrase;
+  line-break:strict;
+}
+.cu-tri-body{
+  margin-top:16px;
+  padding-top:14px;
+  border-top:1px solid rgba(212,175,55,.14);
+}
+.cu-tri-body p{
+  font-size:12.8px;
+  line-height:2.05;
+  letter-spacing:.02em;
+  color:rgba(248,250,252,.74);
+  word-break:auto-phrase;
+}
+.cu-tri-body p + p{margin-top:10px;}
+.cu-tri-body p.is-curry{
+  color:var(--gold-l);
+  font-weight:600;
+}
+
+/* ---------- closing line (dark) ---------- */
+
+.cu-final{
+  max-width:720px;
+  margin:clamp(18px,3vw,26px) auto 0;
+  text-align:center;
+  font-size:clamp(.96rem,3.6vw,1.06rem);
+  line-height:2.05;
+  letter-spacing:.08em;
+  color:rgba(248,250,252,.78);
+  word-break:auto-phrase;
+  line-break:strict;
+}
+
+/* ---------- top page: five column cards ---------- */
+
+.cl-index-list--5{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+  max-width:1080px;
+}
+.cl-index-list--5 .cl-index-card{padding:clamp(24px,2.6vw,34px) clamp(20px,2.4vw,30px);}
+.cl-index-list--5 .cl-index-card h3{font-size:clamp(1rem,1.7vw,1.14rem);line-height:1.8;}
+.cl-index-list--5 .cl-index-text{font-size:.85rem;line-height:2;}
+.cl-index-list--5 .cl-index-more{margin-top:auto;}
+.cl-index-list--5 .cl-index-card:nth-child(5){
+  grid-column:1 / -1;
+  border-color:rgba(212,175,55,.34);
+  border-left:2px solid rgba(212,175,55,.75);
+  background:linear-gradient(150deg, rgba(212,175,55,.12) 0%, rgba(255,255,255,.92) 55%, rgba(255,255,255,.7) 100%);
+}
+.cl-index-list--5 .cl-index-card:nth-child(5) .cl-index-tag,
+.cl-index-list--5 .cl-index-card:nth-child(5) h3,
+.cl-index-list--5 .cl-index-card:nth-child(5) .cl-index-text,
+.cl-index-list--5 .cl-index-card:nth-child(5) .cl-index-more{
+  width:100%;
+  max-width:820px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+/* ---------- column 05: responsive ---------- */
+
+@media (max-width:900px){
+  .cu-mats{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media (max-width:820px){
+  .cu-tris{grid-template-columns:minmax(0,1fr);max-width:600px;}
+  .cl-index-list--5{grid-template-columns:minmax(0,1fr);max-width:880px;}
+  .cl-index-list--5 .cl-index-card h3{font-size:clamp(1.06rem,3.8vw,1.32rem);}
+  .cl-index-list--5 .cl-index-text{font-size:clamp(.84rem,3.4vw,.94rem);}
+  .cl-index-list--5 .cl-index-card:nth-child(5){grid-column:auto;}
+}
+@media (max-width:560px){
+  .cu-mats{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .cu-mat{padding:18px 8px 16px;}
+  .cu-mat-name{font-size:.88rem;letter-spacing:.04em;}
+  .cu-mat:last-child{grid-column:1 / -1;}
+}
